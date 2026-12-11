@@ -4,6 +4,13 @@ All notable changes to this project are documented here. This file is maintained
 automatically by [semantic-release](https://github.com/semantic-release/semantic-release)
 on every release to `main`.
 
+## [0.1.5](https://github.com/bauer-group/CS-NGINXProxy/compare/v0.1.4...v0.1.5) (2026-12-11)
+
+### 🔧 Maintenance
+
+* **deps:** update base image nginx-proxy-manager [skip ci] ([0d067f5](https://github.com/bauer-group/CS-NGINXProxy/commit/0d067f557a7455044e94fb491c3fafbef4008cc3))
+* update Dockerfile version to 0.1.4 ([0eae12f](https://github.com/bauer-group/CS-NGINXProxy/commit/0eae12f460943ef05fc47008b0703c39d3c32b25))
+
 ## [0.1.4](https://github.com/bauer-group/CS-NGINXProxy/compare/v0.1.3...v0.1.4) (2026-11-20)
 
 ### 🔧 Maintenance
